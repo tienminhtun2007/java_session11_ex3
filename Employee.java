@@ -15,6 +15,10 @@ public abstract class Employee {
     public interface BonusEligible {
         public double calculateBonus();
     }
+    public int getId() {return id};
+    public void setId() { return this.id = id};
+    public String getName() {return name};
+    public void setName() {return this.name = name};
     public static void main (String[] args) {
         FullTimeEmployee employee1 = new FullTimeEmployee(1, "A", 10.2);
         PartTimeEmployee employee2 = new PartTimeEmployee(2, "B", 5, 8.8);
